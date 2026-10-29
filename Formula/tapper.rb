@@ -5,13 +5,13 @@
 class Tapper < Formula
   desc "CLI toolset for managing KEGs (Knowledge Exchange Graphs)"
   homepage "https://github.com/jlrickert/tapper"
-  version "0.47.0"
+  version "0.48.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jlrickert/tapper/releases/download/v0.47.0/tap_0.47.0_darwin_amd64.tar.gz"
-      sha256 "233553b15e955fa49094c23a720293539a1031e54b001da3cf7bef7731edf4f7"
+      url "https://github.com/jlrickert/tapper/releases/download/v0.48.0/tap_0.48.0_darwin_amd64.tar.gz"
+      sha256 "b373cac36b4736262259a6fca93a8c601478d958e396e86c3a93a4fbb0b9fec1"
 
       define_method(:install) do
         bin.install "tap"
@@ -19,8 +19,8 @@ class Tapper < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jlrickert/tapper/releases/download/v0.47.0/tap_0.47.0_darwin_arm64.tar.gz"
-      sha256 "f888a65ef948f3f1ef11dc96b67352c01331d8a24130dd770205de3451980f9f"
+      url "https://github.com/jlrickert/tapper/releases/download/v0.48.0/tap_0.48.0_darwin_arm64.tar.gz"
+      sha256 "6ffa6dc69997126c4e7b0034c8121bff4b3b6088dc90bc48a7d06b3da705d2ec"
 
       define_method(:install) do
         bin.install "tap"
@@ -31,16 +31,16 @@ class Tapper < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jlrickert/tapper/releases/download/v0.47.0/tap_0.47.0_linux_amd64.tar.gz"
-      sha256 "22a71cda2cb24f8ff36d6ddea896f5fd157cfd6d7489eb3dbd4570331fc6a27c"
+      url "https://github.com/jlrickert/tapper/releases/download/v0.48.0/tap_0.48.0_linux_amd64.tar.gz"
+      sha256 "570eda1bde954b9f3759db6b5af9f482000a5335d020a45c89cae64517d60e98"
       define_method(:install) do
         bin.install "tap"
         generate_completions_from_executable(bin/"tap", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jlrickert/tapper/releases/download/v0.47.0/tap_0.47.0_linux_arm64.tar.gz"
-      sha256 "b3274cc96819ebd1d4ba883e73efdd8d8d6b2b8cb41be65dcf553da739b5b4e7"
+      url "https://github.com/jlrickert/tapper/releases/download/v0.48.0/tap_0.48.0_linux_arm64.tar.gz"
+      sha256 "ffc5af69f92c7c2bb88fe00ffe518c87c875ec982a26c227554615462354aecf"
       define_method(:install) do
         bin.install "tap"
         generate_completions_from_executable(bin/"tap", "completion")
