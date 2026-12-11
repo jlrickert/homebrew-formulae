@@ -5,13 +5,13 @@
 class Toolrack < Formula
   desc "Multi-user MCP gateway with direct and draft tool access"
   homepage "https://github.com/jlrickert/toolrack"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jlrickert/toolrack/releases/download/v0.2.0/toolrack_0.2.0_darwin_amd64.tar.gz"
-      sha256 "96956c00927fc8a6cb299b7020d974100fbb2d77c6a0ba31ff98bbc1791cd40a"
+      url "https://github.com/jlrickert/toolrack/releases/download/v0.3.0/toolrack_0.3.0_darwin_amd64.tar.gz"
+      sha256 "64e3c23a45f0b2505f0345c9962f987f3e5e62227d6ef58d516c618a5f085f07"
 
       define_method(:install) do
         bin.install "toolrack"
@@ -20,8 +20,8 @@ class Toolrack < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jlrickert/toolrack/releases/download/v0.2.0/toolrack_0.2.0_darwin_arm64.tar.gz"
-      sha256 "0e36e70e02f41c9cd8faa2ff7b435404eb9424622546a289f1fa3dcfd50b5f5d"
+      url "https://github.com/jlrickert/toolrack/releases/download/v0.3.0/toolrack_0.3.0_darwin_arm64.tar.gz"
+      sha256 "f4f477b44485ef2f36cd605ae6a006bc8c82ee66c0ea296ac0ad091803a40d80"
 
       define_method(:install) do
         bin.install "toolrack"
@@ -33,8 +33,8 @@ class Toolrack < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jlrickert/toolrack/releases/download/v0.2.0/toolrack_0.2.0_linux_amd64.tar.gz"
-      sha256 "21751fe0875946573e436b4f88a6392e25026a214dbaf3e6a588895ca211731c"
+      url "https://github.com/jlrickert/toolrack/releases/download/v0.3.0/toolrack_0.3.0_linux_amd64.tar.gz"
+      sha256 "ad50e86d28fa21414ae616d28843976c99fd2d6851716ca96f95835e4730730d"
       define_method(:install) do
         bin.install "toolrack"
         bin.install "toolrackd"
@@ -42,8 +42,8 @@ class Toolrack < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jlrickert/toolrack/releases/download/v0.2.0/toolrack_0.2.0_linux_arm64.tar.gz"
-      sha256 "8473a9c8a9efecb91f0f4e5afdd403d626b428e57f2eb0396612849d8f8f8253"
+      url "https://github.com/jlrickert/toolrack/releases/download/v0.3.0/toolrack_0.3.0_linux_arm64.tar.gz"
+      sha256 "dc5ce782339549ba771d1396f1e394f1845cb36ada156a6db6d9097b20e2e66f"
       define_method(:install) do
         bin.install "toolrack"
         bin.install "toolrackd"
