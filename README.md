@@ -9,6 +9,7 @@ brew tap jlrickert/formulae
 brew install tapper    # KEG management CLI (installs `tap` binary)
 brew install keg       # Project-local KEG tool (installs `keg` binary)
 brew install dots      # Dotfile package manager
+brew install airlock   # CLI for an airlock gateway (installs `airlock` binary)
 ```
 
 Or install directly:
@@ -17,6 +18,7 @@ Or install directly:
 brew install jlrickert/formulae/tapper
 brew install jlrickert/formulae/keg
 brew install jlrickert/formulae/dots
+brew install jlrickert/formulae/airlock
 ```
 
 ## Available Formulas
@@ -26,6 +28,7 @@ brew install jlrickert/formulae/dots
 | tapper   | `tap`  | Full CLI for managing KEG knowledge graphs      |
 | keg      | `keg`  | Project-local KEG management tool               |
 | dots     | `dots` | Brew-style dotfile package manager with taps, profiles, and overlays |
+| airlock  | `airlock` | CLI for airlock, a gateway that lets AI agents run approved scripts on your servers |
 
 ## How it works
 
@@ -36,3 +39,4 @@ release of their respective projects. Do not edit formula files manually.
 | ------- | ------ |
 | tapper, keg | [jlrickert/tapper](https://github.com/jlrickert/tapper) |
 | dots | [jlrickert/dots](https://github.com/jlrickert/dots) |
+| airlock | [jlrickert/airlock](https://github.com/jlrickert/airlock) |
