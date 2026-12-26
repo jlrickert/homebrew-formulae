@@ -5,13 +5,13 @@
 class Airlock < Formula
   desc "Give AI agents approved scripts on your servers, never logins"
   homepage "https://github.com/jlrickert/airlock"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jlrickert/airlock/releases/download/v0.1.0/airlock_0.1.0_darwin_amd64.tar.gz"
-      sha256 "3944b843bfbb448c232a70ad8ae62993b4a1c8336c7c1ba5e502caacb204f2c8"
+      url "https://github.com/jlrickert/airlock/releases/download/v0.2.0/airlock_0.2.0_darwin_amd64.tar.gz"
+      sha256 "3055d7786ad88cca407fd345e26ef6ea63fe178403930a0e108179cbb1aa50f9"
 
       define_method(:install) do
         bin.install "airlock"
@@ -19,8 +19,8 @@ class Airlock < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jlrickert/airlock/releases/download/v0.1.0/airlock_0.1.0_darwin_arm64.tar.gz"
-      sha256 "867e9a9352d0f9690a4f9e6a20442604773e9b800a58d70a49e6496a5c0d8ea2"
+      url "https://github.com/jlrickert/airlock/releases/download/v0.2.0/airlock_0.2.0_darwin_arm64.tar.gz"
+      sha256 "bb37d3ff8d4e303a8e0c6a0a8448e740ab6db618a8b18fb6fe5d85cc621b22f8"
 
       define_method(:install) do
         bin.install "airlock"
@@ -31,16 +31,16 @@ class Airlock < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jlrickert/airlock/releases/download/v0.1.0/airlock_0.1.0_linux_amd64.tar.gz"
-      sha256 "5b54264e56ce5bcafbae21a4afb647709bc432f1b4bbd66f4b2177ae40c8b6c3"
+      url "https://github.com/jlrickert/airlock/releases/download/v0.2.0/airlock_0.2.0_linux_amd64.tar.gz"
+      sha256 "c19609f3d4df368f1605857c468980955999bdf8f880d0c2678dec51201eeabc"
       define_method(:install) do
         bin.install "airlock"
         generate_completions_from_executable(bin/"airlock", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jlrickert/airlock/releases/download/v0.1.0/airlock_0.1.0_linux_arm64.tar.gz"
-      sha256 "c669dbe42913bc9d0fbdc6d63f8cafcbf41cf184268b49ce394573c448bf1961"
+      url "https://github.com/jlrickert/airlock/releases/download/v0.2.0/airlock_0.2.0_linux_arm64.tar.gz"
+      sha256 "8c001b470f74806f79bb7d93b8a2a3800856f34be9cd3b56eda9e9e8bc67e31b"
       define_method(:install) do
         bin.install "airlock"
         generate_completions_from_executable(bin/"airlock", "completion")
